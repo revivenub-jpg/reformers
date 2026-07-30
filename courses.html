@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Explore Courses | RDTC Model Version 3.0</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(135deg,#f8fff8,#ffffff);
+
+color:#333;
+
+overflow-x:hidden;
+
+position:relative;
+
+}
+
+/* ===========================
+   LOGO WATERMARK
+=========================== */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:700px;
+
+height:700px;
+
+background:url("latest logo revive NUB.png") center center no-repeat;
+
+background-size:contain;
+
+opacity:.05;
+
+z-index:-5;
+
+}
+
+/* Background */
+
+.shape1{
+
+position:fixed;
+
+width:550px;
+
+height:550px;
+
+background:#2E8B57;
+
+border-radius:50%;
+
+left:-220px;
+
+top:-220px;
+
+opacity:.08;
+
+filter:blur(8px);
+
+z-index:-4;
+
+}
+
+.shape2{
+
+position:fixed;
+
+width:500px;
+
+height:500px;
+
+background:#FFD54F;
+
+border-radius:50%;
+
+right:-220px;
+
+bottom:-220px;
+
+opacity:.10;
+
+filter:blur(8px);
+
+z-index:-4;
+
+}
+
+/* ===========================
+      HEADER
+=========================== */
+
+.hero{
+
+background:linear-gradient(135deg,#0B7A3B,#157347);
+
+padding:80px 20px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.hero img{
+
+width:90px;
+
+margin-bottom:15px;
+
+filter:drop-shadow(0 5px 10px rgba(0,0,0,.2));
+
+}
+
+.hero h1{
+
+font-size:46px;
+
+font-weight:800;
+
+letter-spacing:1px;
+
+}
+
+.hero p{
+
+margin-top:15px;
+
+font-size:18px;
+
+opacity:.9;
+
+}
+
+/* ===========================
+     MAIN CONTAINER
+=========================== */
+
+.container{
+
+width:90%;
+
+max-width:1200px;
+
+margin:auto;
+
+padding:60px 0;
+
+}
+
+/* ===========================
+      COURSE CARDS
+=========================== */
+
+.course{
+
+background:white;
+
+border-radius:25px;
+
+padding:35px;
+
+margin-bottom:35px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+border-left:8px solid #0B7A3B;
+
+}
+
+.course:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(11,122,59,.15);
+
+}
+
+.course h2{
+
+color:#0B7A3B;
+
+font-size:30px;
+
+margin-bottom:20px;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.course ul{
+
+list-style:none;
+
+}
+
+.course ul li{
+
+padding:12px 0;
+
+border-bottom:1px solid #eee;
+
+font-size:17px;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.course ul li:last-child{
+
+border-bottom:none;
+
+}
+
+.course ul li::before{
+
+content:"✓";
+
+color:#0B7A3B;
+
+font-weight:800;
+
+font-size:18px;
+
+}
+
+/* ===========================
+      FOOTER
+=========================== */
+
+footer{
+
+background:#0B7A3B;
+
+padding:40px;
+
+text-align:center;
+
+color:white;
+
+margin-top:60px;
+
+}
+
+footer p{
+
+opacity:.9;
+
+margin-top:10px;
+
+}
+
+/* ===========================
+     RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.course{
+
+padding:25px;
+
+}
+
+.course h2{
+
+font-size:24px;
+
+}
+
+.course ul li{
+
+font-size:15px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="shape1"></div>
+
+<div class="shape2"></div>
+
+<section class="hero">
+
+<img src="latest logo revive NUB.png" alt="Logo">
+
+<h1>EXPLORE OUR COURSES</h1>
+
+<p>Equipping Leaders • Raising Disciples • Transforming Lives</p>
+
+</section>
+
+<div class="container">
+<!-- ===========================
+     INTRODUCTION
+=========================== -->
+
+<section style="text-align:center;margin-bottom:50px;">
+
+<h2 style="font-size:36px;color:#0B7A3B;margin-bottom:15px;">
+
+Our Training Curriculum
+
+</h2>
+
+<p style="font-size:18px;color:#666;max-width:850px;margin:auto;line-height:1.8;">
+
+The Revive NUB Discipleship Training Course (RDTC) curriculum is carefully designed to build believers spiritually, develop leadership capacity, prepare kingdom ambassadors, transform lives, and equip participants for excellence in every sphere of life.
+
+</p>
+
+</section>
+
+<!-- ===========================
+     PARAKLETOLOGY
+=========================== -->
+
+<div class="course">
+
+<h2>📖 Parakletology</h2>
+
+<ul>
+
+<li>Redemption Realities (RR1.1)</li>
+
+<li>The Holy Spirit (THS1.2)</li>
+
+<li>Priesthood, Prayer and Fasting (PPF1.3)</li>
+
+<li>Personalized Dealings (PSD1.4)</li>
+
+<li>Character School (CS1.5)</li>
+
+</ul>
+
+</div>
+
+<!-- ===========================
+     LEADERSHIP
+=========================== -->
+
+<div class="course">
+
+<h2>👑 Leadership</h2>
+
+<ul>
+
+<li>Concept of Leadership (COL2.1)</li>
+
+<li>Level of Leadership (LEL2.2)</li>
+
+<li>Developing Leadership Qualities (DLQ2.3)</li>
+
+<li>Principles Centered Leadership (PCL2.4)</li>
+
+<li>Visions (VSS2.5)</li>
+
+</ul>
+
+</div>
+
+<!-- ===========================
+     KINGDOM SERVICE
+=========================== -->
+
+<div class="course">
+
+<h2>⛪ Kingdom Service</h2>
+
+<ul>
+
+<li>Concept of Kingdom Service (CKS3.1)</li>
+
+<li>Soul Winning / Kingdom Advancement (SKAD3.2)</li>
+
+<li>Mountains of Influence (MOI3.3)</li>
+
+<li>Evangelism & Homiletics (EVGH3.4)</li>
+
+<li>Discipleship, Mentorship & Fatherhood (DMF3.5)</li>
+
+</ul>
+
+</div>
+
+<!-- ===========================
+     METAMORPHOSIS
+=========================== -->
+
+<div class="course">
+
+<h2>🌱 Metamorphosis</h2>
+
+<ul>
+
+<li>Identity (Self Discovery) (ID4.1)</li>
+
+<li>Mindset (Strongholds & Ideologies) (MSI4.2)</li>
+
+<li>Time Management & Goal Setting, Graph of Life (TMG4.3)</li>
+
+<li>Human Resource Management (HRM4.4)</li>
+
+<li>Physical Health & Sex Education (PHSE4.5)</li>
+
+</ul>
+
+</div>
+
+
+<!-- ===========================
+     FINANCIAL STEWARDSHIP
+=========================== -->
+
+<div class="course">
+
+<h2>💰 Financial Stewardship</h2>
+
+<ul>
+
+<li>Concept of Prosperity (COP5.1)</li>
+
+<li>Financial Intelligence (FIM5.2)</li>
+
+<li>Multiple Streams of Income (MSI5.3)</li>
+
+<li>Business & Investment (BI5.4)</li>
+
+<li>Corporate & Personal Financing (CPF5.5)</li>
+
+</ul>
+
+</div>
+
+
+<!-- ===========================
+     PRACTICUM
+=========================== -->
+
+<div class="course" style="border-left:8px solid #F4A300;">
+
+<h2>🎤 Practicum</h2>
+
+<p style="font-size:17px;line-height:1.9;color:#555;margin-top:15px;">
+
+At the end of the training, participants are expected to apply everything they have learned through a comprehensive <strong>Practicum Presentation</strong>. This practical session is designed to evaluate understanding, leadership growth, communication skills, and the ability to effectively apply biblical principles and training in real-life situations.
+
+</p>
+
+</div>
+
+
+<!-- ===========================
+     EXAMINATION
+=========================== -->
+
+<div class="course" style="border-left:8px solid #F94144;">
+
+<h2>📝 Final Examination</h2>
+
+<p style="font-size:17px;line-height:1.9;color:#555;margin-top:15px;">
+
+Every participant must successfully complete the final examination to demonstrate mastery of the RDTC curriculum. The examination assesses spiritual understanding, leadership development, kingdom service, personal transformation, and financial stewardship covered throughout the programme.
+
+</p>
+
+</div>
+<!-- ===========================
+     WHY CHOOSE RDTC
+=========================== -->
+
+<section style="margin:70px 0;">
+
+<h2 style="text-align:center;
+color:#0B7A3B;
+font-size:38px;
+margin-bottom:15px;">
+
+Why Choose RDTC?
+
+</h2>
+
+<p style="text-align:center;
+max-width:850px;
+margin:0 auto 40px;
+font-size:17px;
+line-height:1.8;
+color:#666;">
+
+The Reformers Discipleship Training Centre is committed to raising believers who are spiritually sound, leadership-driven, purpose-oriented, and equipped to influence their generation for Christ.
+
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>📖 Biblical Foundation</h3>
+
+<p>
+Receive balanced and practical teachings rooted in the Word of God.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>👑 Leadership Development</h3>
+
+<p>
+Develop leadership qualities that prepare you to influence your generation.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🔥 Practical Training</h3>
+
+<p>
+Participate in practicums, mentorship, outreach, and real-life ministry experiences.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ===========================
+     CALL TO ACTION
+=========================== -->
+
+<section style="background:linear-gradient(135deg,#0B7A3B,#157347);
+padding:70px 30px;
+border-radius:25px;
+text-align:center;
+color:white;
+margin-bottom:60px;">
+
+<h2 style="font-size:42px;margin-bottom:20px;">
+
+Ready to Become a Reformer?
+
+</h2>
+
+<p style="font-size:18px;
+max-width:750px;
+margin:auto;
+line-height:1.8;
+opacity:.95;">
+
+Take the next step in your spiritual growth, leadership development, and kingdom assignment by enrolling in the Reformers Discipleship Training Centre.
+
+</p>
+
+<a href="registration.html"
+style="display:inline-block;
+margin-top:35px;
+padding:18px 45px;
+background:#FFD54F;
+color:#0B7A3B;
+font-size:18px;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+transition:.4s;">
+
+Register Now →
+
+</a>
+
+</section>
+
+
+<!-- ===========================
+     FOOTER
+=========================== -->
+
+<footer>
+
+<h2 style="font-size:30px;">
+
+THE REFORMERS
+
+</h2>
+
+<p style="margin-top:10px;">
+
+RDTC MODEL VERSION 3.0
+
+</p>
+
+<p style="margin-top:20px;">
+
+Equipping Leaders • Raising Disciples • Transforming Lives
+
+</p>
+
+<hr style="margin:30px auto;
+width:120px;
+border:2px solid rgba(255,255,255,.3);">
+
+<p style="opacity:.85;">
+
+© 2026 Revive NUB | All Rights Reserved
+
+</p>
+
+<p style="margin-top:10px;
+font-weight:600;
+letter-spacing:1px;">
+
+One Moment of Excellence
+
+</p>
+
+</footer>
+
+</div>
+
+</body>
+
+</html>

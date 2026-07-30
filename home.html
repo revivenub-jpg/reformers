@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RDTC Model Version 3.0</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(135deg,#f8fff8,#ffffff);
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+/* ==========================
+   LOGO WATERMARK
+========================== */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:700px;
+
+height:700px;
+
+background:url("latest logo revive NUB.png") center center no-repeat;
+
+background-size:contain;
+
+opacity:.06;
+
+z-index:-5;
+
+}
+
+/* ==========================
+   BACKGROUND SHAPES
+========================== */
+
+.shape1{
+
+position:fixed;
+
+width:550px;
+
+height:550px;
+
+background:#2E8B57;
+
+left:-220px;
+
+top:-220px;
+
+border-radius:50%;
+
+opacity:.08;
+
+filter:blur(5px);
+
+z-index:-4;
+
+}
+
+.shape2{
+
+position:fixed;
+
+width:500px;
+
+height:500px;
+
+background:#FFD54F;
+
+right:-220px;
+
+bottom:-220px;
+
+border-radius:50%;
+
+opacity:.10;
+
+filter:blur(5px);
+
+z-index:-4;
+
+}
+
+.shape3{
+
+position:fixed;
+
+width:300px;
+
+height:300px;
+
+background:#2E8B57;
+
+right:10%;
+
+top:55%;
+
+border-radius:50%;
+
+opacity:.04;
+
+filter:blur(40px);
+
+z-index:-4;
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+position:relative;
+
+width:300px;
+
+height:300px;
+
+background:white;
+
+border-radius:50%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+box-shadow:0 25px 55px rgba(0,0,0,.15);
+
+cursor:pointer;
+
+transition:.6s;
+
+z-index:10;
+
+border:8px solid rgba(255,255,255,.8);
+
+}
+
+.hero:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 30px 60px rgba(11,122,59,.25);
+
+}
+
+.hero img{
+
+width:90px;
+
+margin-bottom:15px;
+
+filter:drop-shadow(0 8px 12px rgba(0,0,0,.18));
+
+}
+
+.hero h1{
+
+font-size:30px;
+
+color:#0B7A3B;
+
+font-weight:800;
+
+letter-spacing:1px;
+
+text-align:center;
+
+}
+
+.hero h2{
+
+margin-top:8px;
+
+font-size:15px;
+
+color:#555;
+
+text-align:center;
+
+}
+
+.hero p{
+
+margin-top:18px;
+
+font-size:14px;
+
+color:#888;
+
+font-weight:600;
+
+}
+
+/* ==========================
+   MENU CARDS
+========================== */
+
+.card{
+
+position:absolute;
+
+width:190px;
+
+padding:18px;
+
+border-radius:18px;
+
+text-decoration:none;
+
+color:white;
+
+font-weight:600;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+opacity:0;
+
+pointer-events:none;
+
+transition:all 1s ease;
+
+}
+
+/* Individual Colors */
+
+.about{
+
+background:#2E8B57;
+
+}
+
+.courses{
+
+background:#5E60CE;
+
+}
+
+.gallery{
+
+background:#F4A261;
+
+}
+
+.registration{
+
+background:#F94144;
+
+}
+
+.contact{
+
+background:#00A8E8;
+
+}
+
+/* Hidden Position */
+
+.about,
+.courses,
+.gallery,
+.registration,
+.contact{
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%) scale(.5);
+
+}
+
+/* Show Animation */
+
+.show .about{
+
+top:14%;
+
+left:12%;
+
+opacity:1;
+
+transform:translate(0,0) scale(1);
+
+pointer-events:auto;
+
+transition:5s;
+
+}
+
+.show .courses{
+
+top:18%;
+
+right:8%;
+
+left:auto;
+
+opacity:1;
+
+transform:scale(1);
+
+pointer-events:auto;
+
+transition:5s;
+
+}
+
+.show .gallery{
+
+bottom:30%;
+
+left:8%;
+
+top:auto;
+
+opacity:1;
+
+transform:scale(1);
+
+pointer-events:auto;
+
+transition:5s;
+
+}
+
+.show .registration{
+
+bottom:8%;
+
+left:50%;
+
+top:auto;
+
+transform:translateX(-50%) scale(1);
+
+opacity:1;
+
+pointer-events:auto;
+
+transition:5s;
+
+}
+
+.show .contact{
+
+bottom:22%;
+
+right:8%;
+
+left:auto;
+
+top:auto;
+
+opacity:1;
+
+transform:scale(1);
+
+pointer-events:auto;
+
+transition:5s;
+
+}
+
+.card:hover{
+
+transform:scale(1.08);
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+width:230px;
+
+height:230px;
+
+}
+
+.hero img{
+
+width:70px;
+
+}
+
+.hero h1{
+
+font-size:22px;
+
+}
+
+.hero h2{
+
+font-size:13px;
+
+}
+
+.card{
+
+width:145px;
+
+font-size:14px;
+
+padding:15px;
+
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Background -->
+<div class="shape1"></div>
+<div class="shape2"></div>
+<div class="shape3"></div>
+
+<!-- ==========================
+     HERO SECTION
+=========================== -->
+
+<div class="hero" id="hero">
+
+    <img src="latest logo revive NUB.png" alt="RDTC Logo">
+
+    <h1>THE REFORMERS</h1>
+
+    <h2>RDTC MODEL VERSION 3.0</h2>
+
+    <p>Tap To Explore</p>
+
+</div>
+
+<!-- ==========================
+     MENU CARDS
+=========================== -->
+
+<a href="about.html" class="card about">
+
+    📖 About RDTC
+
+</a>
+
+<a href="courses.html" class="card courses">
+
+    📚 Explore Courses
+
+</a>
+
+<a href="gallery.html" class="card gallery">
+
+    🖼 Gallery
+
+</a>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSen5XZbI4eY05gjmWg4iyRlSrTThU_9QT5arcMp1-xZ5cZvxQ/viewform?usp=dialog" class="card registration">
+
+    📝 Registration
+
+</a>
+
+<a href="contact.html" class="card contact">
+
+    📞 Contact
+
+</a>
+
+<!-- ==========================
+     FOOTER LABEL
+=========================== -->
+
+<div style="position:fixed;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+color:#0B7A3B;
+font-size:14px;
+font-weight:600;
+letter-spacing:1px;
+opacity:.7;">
+
+One Moment of Excellence
+
+</div>
+<!-- ==========================
+        JAVASCRIPT
+========================== -->
+
+<script>
+
+const hero = document.getElementById("hero");
+
+let opened = false;
+
+hero.addEventListener("click", function(){
+
+    opened = !opened;
+
+    if(opened){
+
+        document.body.classList.add("show");
+
+        hero.style.transform = "scale(.88)";
+
+        hero.style.boxShadow = "0 35px 70px rgba(11,122,59,.35)";
+
+        hero.querySelector("p").innerHTML = "Select a Page";
+
+    }
+
+    else{
+
+        document.body.classList.remove("show");
+
+        hero.style.transform = "scale(1)";
+
+        hero.style.boxShadow = "0 25px 55px rgba(0,0,0,.15)";
+
+        hero.querySelector("p").innerHTML = "Tap To Explore";
+
+    }
+
+});
+
+</script>
+<script>
+
+const hero = document.getElementById("hero");
+
+hero.addEventListener("click", function(){
+
+document.body.classList.toggle("show");
+
+if(document.body.classList.contains("show")){
+
+hero.style.transform="scale(.88) rotate(360deg)";
+
+hero.querySelector("p").innerHTML="Choose a Section";
+
+}
+
+else{
+
+hero.style.transform="scale(1) rotate(0deg)";
+
+hero.querySelector("p").innerHTML="Tap To Explore";
+
+}
+
+});
+
+</script>

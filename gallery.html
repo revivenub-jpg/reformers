@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery | RDTC Model Version 3.0</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#f8fff8,#ffffff);
+
+overflow-x:hidden;
+
+color:#333;
+
+position:relative;
+
+}
+
+/* ==========================
+   LOGO WATERMARK
+========================== */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:700px;
+
+height:700px;
+
+background:url("latest logo revive NUB.png") center center no-repeat;
+
+background-size:contain;
+
+opacity:.05;
+
+z-index:-5;
+
+}
+
+/* ==========================
+   BACKGROUND
+========================== */
+
+.shape1{
+
+position:fixed;
+
+width:520px;
+
+height:520px;
+
+background:#2E8B57;
+
+border-radius:50%;
+
+left:-220px;
+
+top:-220px;
+
+opacity:.08;
+
+filter:blur(10px);
+
+z-index:-4;
+
+}
+
+.shape2{
+
+position:fixed;
+
+width:450px;
+
+height:450px;
+
+background:#FFD54F;
+
+border-radius:50%;
+
+right:-180px;
+
+bottom:-180px;
+
+opacity:.08;
+
+filter:blur(10px);
+
+z-index:-4;
+
+}
+
+/* ==========================
+      HERO
+========================== */
+
+.hero{
+
+background:linear-gradient(135deg,#0B7A3B,#157347);
+
+padding:80px 20px;
+
+text-align:center;
+
+color:white;
+
+}
+
+.hero img{
+
+width:90px;
+
+margin-bottom:20px;
+
+}
+
+.hero h1{
+
+font-size:46px;
+
+font-weight:800;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+margin-top:15px;
+
+opacity:.9;
+
+max-width:750px;
+
+margin-left:auto;
+
+margin-right:auto;
+
+line-height:1.8;
+
+}
+
+/* ==========================
+     CONTAINER
+========================== */
+
+.container{
+
+width:90%;
+
+max-width:1200px;
+
+margin:auto;
+
+padding:70px 0;
+
+}
+
+/* ==========================
+      SECTION
+========================== */
+
+.section{
+
+margin-bottom:90px;
+
+}
+
+.section-title{
+
+font-size:34px;
+
+color:#0B7A3B;
+
+margin-bottom:15px;
+
+text-align:center;
+
+}
+
+.section-text{
+
+max-width:800px;
+
+margin:auto;
+
+text-align:center;
+
+font-size:17px;
+
+line-height:1.9;
+
+color:#666;
+
+margin-bottom:40px;
+
+}
+
+/* ==========================
+     GALLERY GRID
+========================== */
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.photo{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.photo:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 25px 40px rgba(11,122,59,.15);
+
+}
+
+.photo img{
+
+width:100%;
+
+height:260px;
+
+object-fit:cover;
+
+transition:.6s;
+
+}
+
+.photo:hover img{
+
+transform:scale(1.08);
+
+}
+
+.caption{
+
+padding:20px;
+
+text-align:center;
+
+}
+
+.caption h3{
+
+color:#0B7A3B;
+
+margin-bottom:10px;
+
+}
+
+.caption p{
+
+color:#666;
+
+line-height:1.7;
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.section-title{
+
+font-size:28px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="shape1"></div>
+
+<div class="shape2"></div>
+
+<section class="hero">
+
+<img src="latest logo revive NUB.png">
+
+<h1>OUR GALLERY</h1>
+
+<p>
+
+Capturing moments of transformation, discipleship, leadership development, and celebration at The Reformers Discipleship Training Centre.
+
+</p>
+
+</section>
+
+<div class="container">
+
+<!-- ==========================
+     CLASSROOM TRAINING
+========================== -->
+
+<section class="section">
+
+<h2 class="section-title">
+
+📚 Classroom Training
+
+</h2>
+
+<p class="section-text">
+
+Every transformation begins with sound teaching. Our classroom sessions provide participants with biblical truth, practical leadership principles, discipleship training, and life-transforming knowledge that prepares them for kingdom impact.
+
+</p>
+
+<div class="gallery-grid">
+
+<div class="photo">
+
+<img src="fellowship.jpg" alt="Classroom Training">
+
+<div class="caption">
+
+<h3>Teaching Session</h3>
+
+<p>
+Interactive teaching sessions designed to deepen biblical understanding and leadership capacity.
+</p>
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="outreach 2.jpg" alt="Leadership Class">
+
+<div class="caption">
+
+<h3>Leadership Development</h3>
+
+<p>
+Students are equipped with practical leadership skills through engaging discussions and mentoring.
+</p>
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="WhatsApp Image 2026-07-29 at 2.42.59 PM.jpeg" alt="Bible Training">
+
+<div class="caption">
+
+<h3>Discipleship Training</h3>
+
+<p>
+Building believers with sound doctrine, spiritual maturity, and kingdom values for everyday living.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     PRACTICUM
+========================== -->
+
+<section class="section">
+
+<h2 class="section-title">
+
+🎤 Practicum
+
+</h2>
+
+<p class="section-text">
+
+Learning becomes impactful when it is put into practice. Through the practicum, participants demonstrate what they have learned by presenting, ministering, leading, and applying biblical principles in real-life situations.
+
+</p>
+
+<div class="gallery-grid">
+
+<div class="photo">
+
+<img src="practicum.JPG" alt="Practicum Presentation">
+
+<div class="caption">
+
+<h3>Presentation</h3>
+
+<p>
+Participants confidently present their understanding of the curriculum before facilitators and colleagues.
+</p>
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="Praticum 1.JPG" alt="Team Activities">
+
+<div class="caption">
+
+<h3>Practical Exercise</h3>
+
+<p>
+Hands-on activities that develop confidence, teamwork, communication, and ministry effectiveness.
+</p>
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="RDTC practicum2.JPG" alt="Leadership Practice">
+
+<div class="caption">
+
+<h3>Leadership in Action</h3>
+
+<p>
+Every participant is challenged to lead, serve, and demonstrate kingdom principles through practical assignments.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================
+     GRADUATION
+========================== -->
+
+<section class="section">
+
+<h2 class="section-title">
+
+🎓 Graduation Ceremony
+
+</h2>
+
+<p class="section-text">
+
+Graduation marks the successful completion of the Reformers Discipleship Training Centre programme. It is a time of thanksgiving, celebration, and commissioning as participants are recognized for their commitment to spiritual growth, leadership development, and kingdom service.
+
+</p>
+
+<div class="gallery-grid">
+
+<div class="photo">
+
+<img src="RDTC.png" alt="Graduation Ceremony">
+
+<div class="caption">
+
+<h3>Graduation Day</h3>
+
+<p>
+
+Celebrating the successful completion of the RDTC programme with joy, gratitude, and thanksgiving.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="graduation 1.jpg" alt="Certificate Presentation">
+
+<div class="caption">
+
+<h3>Certificate Presentation</h3>
+
+<p>
+
+Graduates are honored for their dedication, commitment, and successful completion of the training programme.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="photo">
+
+<img src="group photo.jpg" alt="Group Photograph">
+
+<div class="caption">
+
+<h3>Class Photograph</h3>
+
+<p>
+
+Capturing memorable moments as graduates celebrate together, ready to impact their generation.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================
+     GALLERY QUOTE
+========================== -->
+
+<section style="background:linear-gradient(135deg,#0B7A3B,#157347);
+padding:70px 30px;
+border-radius:25px;
+text-align:center;
+color:white;
+margin-bottom:70px;">
+
+<h2 style="font-size:40px;margin-bottom:20px;">
+
+Every Picture Tells a Story
+
+</h2>
+
+<p style="max-width:850px;
+margin:auto;
+font-size:18px;
+line-height:1.9;">
+
+These moments reflect lives transformed, leaders raised, disciples equipped, and a generation prepared to influence the world for Jesus Christ. Every class, every practicum, and every graduation is another testimony of God's faithfulness through The Reformers Discipleship Training Centre.
+
+</p>
+
+</section>
+<!-- ==========================
+     CALL TO ACTION
+========================== -->
+
+<section style="text-align:center;margin:80px 0;">
+
+<h2 style="font-size:38px;color:#0B7A3B;margin-bottom:20px;">
+
+Become Part of the Next Story
+
+</h2>
+
+<p style="max-width:800px;
+margin:auto;
+font-size:18px;
+line-height:1.9;
+color:#666;">
+
+The next gallery could feature you. Join The Reformers Discipleship Training Centre and become part of a growing community of believers committed to spiritual growth, leadership, and kingdom impact.
+
+</p>
+
+<a href="registration.html"
+style="display:inline-block;
+margin-top:35px;
+padding:18px 45px;
+background:#0B7A3B;
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:700;
+border-radius:50px;
+transition:.4s;">
+
+Register Today →
+
+</a>
+
+</section>
+
+<!-- ==========================
+     FOOTER
+========================== -->
+
+<footer>
+
+<img src="latest logo revive NUB.png"
+style="width:70px;margin-bottom:15px;">
+
+<h2 style="font-size:32px;">
+
+THE REFORMERS
+
+</h2>
+
+<h3 style="margin-top:10px;font-weight:500;">
+
+RDTC MODEL VERSION 3.0
+
+</h3>
+
+<p style="margin-top:20px;max-width:650px;margin-left:auto;margin-right:auto;line-height:1.8;opacity:.9;">
+
+Equipping Leaders • Raising Disciples • Transforming Lives Through Sound Biblical Teaching.
+
+</p>
+
+<hr style="width:120px;
+margin:30px auto;
+border:2px solid rgba(255,255,255,.3);">
+
+<p>
+
+© 2026 Revive NUB. All Rights Reserved.
+
+</p>
+
+<p style="margin-top:10px;
+font-weight:700;
+letter-spacing:1px;">
+
+One Moment of Excellence
+
+</p>
+
+</footer>
+
+</div>
+
+<style>
+
+/* ==========================
+      FOOTER
+========================== */
+
+footer{
+
+background:#0B7A3B;
+
+color:white;
+
+text-align:center;
+
+padding:60px 20px;
+
+margin-top:80px;
+
+}
+
+/* ==========================
+     BUTTON HOVER
+========================== */
+
+a:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 30px rgba(11,122,59,.25);
+
+}
+
+/* ==========================
+      FADE ANIMATION
+========================== */
+
+.photo{
+
+animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+</style>
+
+</body>
+
+</html>

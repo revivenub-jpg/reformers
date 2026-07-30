@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Revive NUB</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(135deg,#f8fff8,#ffffff);
+color:#333;
+overflow-x:hidden;
+position:relative;
+
+}
+
+/* Logo Watermark */
+
+body::before{
+
+content:"";
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:700px;
+height:700px;
+background:url("latest logo revive NUB.png") center center no-repeat;
+background-size:contain;
+opacity:.06;
+z-index:-3;
+
+}
+
+/* Decorative Shapes */
+
+.shape1{
+
+position:fixed;
+width:500px;
+height:500px;
+background:#2E8B57;
+border-radius:50%;
+left:-180px;
+top:-180px;
+opacity:.08;
+z-index:-2;
+
+}
+
+.shape2{
+
+position:fixed;
+width:450px;
+height:450px;
+background:#FFD54F;
+border-radius:50%;
+right:-180px;
+bottom:-180px;
+opacity:.10;
+z-index:-2;
+
+}
+
+/* Hero */
+
+.hero{
+
+background:linear-gradient(135deg,#0B7A3B,#157347);
+color:white;
+padding:90px 20px;
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:48px;
+font-weight:800;
+letter-spacing:1px;
+
+}
+
+.hero p{
+
+margin-top:15px;
+font-size:18px;
+opacity:.9;
+
+}
+
+.container{
+
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:70px 0;
+
+}
+
+.section{
+
+background:white;
+padding:45px;
+margin-bottom:40px;
+border-radius:22px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.section-title{
+
+font-size:34px;
+color:#0B7A3B;
+margin-bottom:25px;
+border-left:6px solid #F4A300;
+padding-left:15px;
+
+}
+
+.section-text{
+
+font-size:17px;
+line-height:1.9;
+
+}
+
+/* Story */
+
+.story-container{
+
+display:flex;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+
+}
+
+.story-image{
+
+flex:1;
+min-width:280px;
+text-align:center;
+
+}
+
+.story-image img{
+
+width:100%;
+max-width:320px;
+border-radius:20px;
+border:5px solid white;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.story-image h4{
+
+margin-top:20px;
+color:#0B7A3B;
+font-size:22px;
+
+}
+
+.story-image p{
+
+color:#777;
+
+}
+
+.story-content{
+
+flex:2;
+min-width:300px;
+
+}
+/* Vision Cards */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+margin-top:35px;
+
+}
+
+.card{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+text-align:center;
+
+transition:.4s;
+
+border-top:6px solid #0B7A3B;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border-top:6px solid #F4A300;
+
+}
+
+.card h3{
+
+color:#0B7A3B;
+
+margin-bottom:15px;
+
+font-size:26px;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+}
+
+/* Core Values */
+
+.values-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+margin-top:30px;
+
+}
+
+.value-card{
+
+background:white;
+
+padding:25px;
+
+text-align:center;
+
+border-radius:18px;
+
+font-weight:700;
+
+font-size:18px;
+
+color:#0B7A3B;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.value-card:hover{
+
+background:#0B7A3B;
+
+color:white;
+
+transform:translateY(-8px);
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+.story-container{
+
+flex-direction:column;
+
+}
+
+.story-image{
+
+order:-1;
+
+}
+
+.section{
+
+padding:30px;
+
+}
+
+.section-title{
+
+font-size:28px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="shape1"></div>
+<div class="shape2"></div>
+
+<section class="hero">
+
+<h1>ABOUT REVIVE NUB</h1>
+
+<p>Revealing Jesus • Raising Disciples • Transforming Generations</p>
+
+</section>
+
+<div class="container">
+
+<section class="section">
+
+<h2 class="section-title">
+
+What Is Revive NUB?
+
+</h2>
+
+<div class="section-text">
+
+<p>
+
+Revive NUB is a revival-driven movement established through God's instruction to reveal Jesus Christ to the younger generation, raise disciples, and equip them to become agents of transformation in their generation.
+
+</p>
+
+<br>
+
+<p>
+
+The word "NUB" represents a nucleus bond — a strong and intentional connection that brings believers together around Christ, discipleship, purpose, and impact.
+
+</p>
+
+</div>
+
+</section>
+<section class="section">
+
+<h2 class="section-title">
+
+Our Story
+
+</h2>
+
+<div class="story-container">
+
+<div class="story-image">
+
+<img src="image 1.1.png" alt="James Samuel">
+
+<h4>James Samuel</h4>
+
+<p>Founder & Coordinator, Revive NUB</p>
+
+</div>
+
+<div class="story-content">
+
+<p>
+
+Revive NUB was founded on February 4, 2025, in Jos, Plateau State, Nigeria, by James Samuel, a Mechanical Engineering student of the University of Jos.
+
+</p>
+
+<br>
+
+<p>
+
+The vision was birthed through seasons of prayer and several encounters with Jesus Christ, accompanied by a burden to reveal Jesus to the younger generation and raise believers who would live as expressions of His life and purpose.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- VISION SECTION -->
+
+<section class="section">
+
+<h2 class="section-title">
+
+Vision of Revive NUB
+
+</h2>
+
+<div class="section-text">
+
+<p>
+
+To reveal Jesus to a dying world; to be an extension, expression, and experience of Jesus to all men so that men will be:
+
+</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>REDEEMED</h3>
+
+<p>
+
+Redeemed to God through strategic outreaches.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>REPAIRED</h3>
+
+<p>
+
+Repaired through deep encounters in worship and fellowship in God's presence.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>REBUILT</h3>
+
+<p>
+
+Rebuilt through constructive, balanced discipleship training.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CORE VALUES -->
+
+<section class="section">
+
+<h2 class="section-title">
+
+Our Core Values
+
+</h2>
+
+<div class="values-grid">
+
+<div class="value-card">📖<br><br>Outreach</div>
+
+<div class="value-card">🙏<br><br>Prayer</div>
+
+<div class="value-card">📚<br><br>Teaching</div>
+
+<div class="value-card">🎵<br><br>Worship</div>
+
+<div class="value-card">⏰<br><br>Time Management</div>
+
+<div class="value-card">⭐<br><br>Excellence</div>
+
+<div class="value-card">🤝<br><br>Accountability</div>
+
+<div class="value-card">🌱<br><br>Discipleship</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer style="background:#0B7A3B;padding:40px;text-align:center;color:white;margin-top:60px;">
+
+<h3>Revive NUB</h3>
+
+<p style="margin-top:10px;opacity:.9;">
+
+Revealing Jesus • Raising Disciples • Transforming Generations
+
+</p>
+
+</footer>
+
+</div>
+
+</body>
+
+</html>
