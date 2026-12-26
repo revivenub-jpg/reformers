@@ -1,607 +1,625 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4eddd">
 
-<title>RDTC Model Version 3.0</title>
+<title>RDTC | Revive NUB</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+:root {
+    --cream: #f4eddd;
+    --gold: #c69b35;
+    --gold-light: #e7c66d;
+    --black: #171612;
+    --muted: #6d6658;
 }
 
-html{
-scroll-behavior:smooth;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-
-background:linear-gradient(135deg,#f8fff8,#ffffff);
-
-min-height:100vh;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-overflow:hidden;
-
-position:relative;
-
+html, body {
+    width: 100%;
+    min-height: 100%;
 }
 
-/* ==========================
-   LOGO WATERMARK
-========================== */
-
-body::before{
-
-content:"";
-
-position:fixed;
-
-top:50%;
-
-left:50%;
-
-transform:translate(-50%,-50%);
-
-width:700px;
-
-height:700px;
-
-background:url("latest logo revive NUB.png") center center no-repeat;
-
-background-size:contain;
-
-opacity:.06;
-
-z-index:-5;
-
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--black);
+    background:
+        radial-gradient(circle at 15% 15%, rgba(255,255,255,.9), transparent 35%),
+        radial-gradient(circle at 90% 80%, rgba(198,155,53,.15), transparent 35%),
+        linear-gradient(135deg, #fffaf0, #eee3cc 55%, #f8f0df);
+    overflow: hidden;
 }
 
-/* ==========================
-   BACKGROUND SHAPES
-========================== */
+/* BACKGROUND WATERMARK */
 
-.shape1{
-
-position:fixed;
-
-width:550px;
-
-height:550px;
-
-background:#2E8B57;
-
-left:-220px;
-
-top:-220px;
-
-border-radius:50%;
-
-opacity:.08;
-
-filter:blur(5px);
-
-z-index:-4;
-
+body::before {
+    content: "";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: min(75vw, 650px);
+    height: min(75vw, 650px);
+    transform: translate(-50%,-50%);
+    background: url("latest logo revive NUB.png") center center no-repeat;
+    background-size: contain;
+    opacity: .045;
+    pointer-events: none;
+    z-index: 0;
 }
 
-.shape2{
+/* BACKGROUND DECORATION */
 
-position:fixed;
-
-width:500px;
-
-height:500px;
-
-background:#FFD54F;
-
-right:-220px;
-
-bottom:-220px;
-
-border-radius:50%;
-
-opacity:.10;
-
-filter:blur(5px);
-
-z-index:-4;
-
+.shape {
+    position: fixed;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
 }
 
-.shape3{
-
-position:fixed;
-
-width:300px;
-
-height:300px;
-
-background:#2E8B57;
-
-right:10%;
-
-top:55%;
-
-border-radius:50%;
-
-opacity:.04;
-
-filter:blur(40px);
-
-z-index:-4;
-
+.shape1 {
+    width: 500px;
+    height: 500px;
+    background: var(--gold);
+    left: -230px;
+    top: -230px;
+    opacity: .09;
+    filter: blur(5px);
 }
 
-/* ==========================
-   HERO
-========================== */
-
-.hero{
-
-position:relative;
-
-width:300px;
-
-height:300px;
-
-background:white;
-
-border-radius:50%;
-
-display:flex;
-
-flex-direction:column;
-
-justify-content:center;
-
-align-items:center;
-
-box-shadow:0 25px 55px rgba(0,0,0,.15);
-
-cursor:pointer;
-
-transition:.6s;
-
-z-index:10;
-
-border:8px solid rgba(255,255,255,.8);
-
+.shape2 {
+    width: 500px;
+    height: 500px;
+    background: #8b6722;
+    right: -230px;
+    bottom: -230px;
+    opacity: .08;
+    filter: blur(5px);
 }
 
-.hero:hover{
-
-transform:scale(1.05);
-
-box-shadow:0 30px 60px rgba(11,122,59,.25);
-
+.shape3 {
+    width: 300px;
+    height: 300px;
+    background: var(--gold-light);
+    right: 10%;
+    top: 50%;
+    opacity: .08;
+    filter: blur(50px);
 }
 
-.hero img{
+/* MAIN STAGE */
 
-width:90px;
-
-margin-bottom:15px;
-
-filter:drop-shadow(0 8px 12px rgba(0,0,0,.18));
-
+.home-stage {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 560px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    z-index: 1;
 }
 
-.hero h1{
+/* CENTRAL RDTC CIRCLE */
 
-font-size:30px;
-
-color:#0B7A3B;
-
-font-weight:800;
-
-letter-spacing:1px;
-
-text-align:center;
-
+.hero {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 310px;
+    height: 310px;
+    background: linear-gradient(145deg, #fffdf7, #f3e8d1);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow:
+        0 25px 55px rgba(0,0,0,.13),
+        inset 0 0 0 2px rgba(198,155,53,.35);
+    cursor: pointer;
+    transition: box-shadow .5s ease;
+    z-index: 10;
+    border: 8px solid rgba(255,255,255,.8);
+    text-align: center;
+    padding: 20px;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.hero h2{
-
-margin-top:8px;
-
-font-size:15px;
-
-color:#555;
-
-text-align:center;
-
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px solid rgba(198,155,53,.45);
+    border-radius: 50%;
+    pointer-events: none;
 }
 
-.hero p{
-
-margin-top:18px;
-
-font-size:14px;
-
-color:#888;
-
-font-weight:600;
-
+.hero:hover {
+    box-shadow: 0 30px 65px rgba(135,99,25,.2);
 }
 
-/* ==========================
-   MENU CARDS
-========================== */
-
-.card{
-
-position:absolute;
-
-width:190px;
-
-padding:18px;
-
-border-radius:18px;
-
-text-decoration:none;
-
-color:white;
-
-font-weight:600;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-box-shadow:0 15px 35px rgba(0,0,0,.15);
-
-opacity:0;
-
-pointer-events:none;
-
-transition:all 1s ease;
-
+.hero:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 6px;
 }
 
-/* Individual Colors */
-
-.about{
-
-background:#2E8B57;
-
+.hero img {
+    width: 85px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 5px 8px rgba(0,0,0,.13));
 }
 
-.courses{
-
-background:#5E60CE;
-
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    color: var(--black);
+    font-weight: 800;
+    letter-spacing: 3px;
 }
 
-.gallery{
-
-background:#F4A261;
-
+.hero h2 {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #a77d24;
+    font-weight: 800;
+    letter-spacing: 3px;
 }
 
-.registration{
-
-background:#F94144;
-
+.description {
+    margin-top: 9px;
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--muted);
+    max-width: 210px;
 }
 
-.contact{
-
-background:#00A8E8;
-
+.tap-text {
+    margin-top: 15px;
+    font-size: 10px;
+    color: #94701e;
+    font-weight: 800;
+    letter-spacing: 2px;
 }
 
-/* Hidden Position */
+/* FLOATING NAVIGATION CARDS */
 
-.about,
-.courses,
-.gallery,
-.registration,
-.contact{
+.card {
+    position: absolute;
+    width: 205px;
+    min-height: 65px;
+    padding: 15px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--black);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
 
-top:50%;
+    background: linear-gradient(120deg, #fffdf7, #eee0bd);
+    border: 1px solid rgba(198,155,53,.7);
 
-left:50%;
+    box-shadow:
+        0 12px 28px rgba(0,0,0,.10),
+        inset 0 1px 2px rgba(255,255,255,.9);
 
-transform:translate(-50%,-50%) scale(.5);
+    opacity: 0;
+    pointer-events: none;
 
+    transform: translate(-50%,-50%) scale(.3);
+    z-index: 5;
+
+    transition:
+        opacity .8s ease,
+        box-shadow .4s ease,
+        background .4s ease;
 }
 
-/* Show Animation */
-
-.show .about{
-
-top:14%;
-
-left:12%;
-
-opacity:1;
-
-transform:translate(0,0) scale(1);
-
-pointer-events:auto;
-
-transition:5s;
-
+.card .symbol {
+    font-size: 21px;
+    color: #a77d24;
 }
 
-.show .courses{
-
-top:18%;
-
-right:8%;
-
-left:auto;
-
-opacity:1;
-
-transform:scale(1);
-
-pointer-events:auto;
-
-transition:5s;
-
+.card:hover {
+    background: linear-gradient(120deg, #fffdf8, #e8d19b);
+    box-shadow: 0 16px 35px rgba(135,99,25,.23);
 }
 
-.show .gallery{
+/* CLOSED POSITIONS */
 
-bottom:30%;
-
-left:8%;
-
-top:auto;
-
-opacity:1;
-
-transform:scale(1);
-
-pointer-events:auto;
-
-transition:5s;
-
+.about {
+    left: 50%;
+    top: 50%;
 }
 
-.show .registration{
-
-bottom:8%;
-
-left:50%;
-
-top:auto;
-
-transform:translateX(-50%) scale(1);
-
-opacity:1;
-
-pointer-events:auto;
-
-transition:5s;
-
+.courses {
+    left: 50%;
+    top: 50%;
 }
 
-.show .contact{
-
-bottom:22%;
-
-right:8%;
-
-left:auto;
-
-top:auto;
-
-opacity:1;
-
-transform:scale(1);
-
-pointer-events:auto;
-
-transition:5s;
-
+.gallery {
+    left: 50%;
+    top: 50%;
 }
 
-.card:hover{
-
-transform:scale(1.08);
-
+.registration {
+    left: 50%;
+    top: 50%;
 }
 
-@media(max-width:768px){
-
-.hero{
-
-width:230px;
-
-height:230px;
-
+.contact {
+    left: 50%;
+    top: 50%;
 }
 
-.hero img{
+/* FLOATING POSITIONS */
 
-width:70px;
-
+.show .about {
+    left: 24%;
+    top: 25%;
+    opacity: 1;
+    pointer-events: auto;
+    animation: swimOne 5s ease-in-out infinite;
 }
 
-.hero h1{
-
-font-size:22px;
-
+.show .courses {
+    left: 76%;
+    top: 26%;
+    opacity: 1;
+    pointer-events: auto;
+    animation: swimTwo 6s ease-in-out infinite;
 }
 
-.hero h2{
-
-font-size:13px;
-
+.show .gallery {
+    left: 13%;
+    top: 65%;
+    opacity: 1;
+    pointer-events: auto;
+    animation: swimThree 5.5s ease-in-out infinite;
 }
 
-.card{
-
-width:145px;
-
-font-size:14px;
-
-padding:15px;
-
+.show .registration {
+    left: 50%;
+    top: 86%;
+    opacity: 1;
+    pointer-events: auto;
+    animation: swimFour 6.5s ease-in-out infinite;
 }
 
+.show .contact {
+    left: 87%;
+    top: 65%;
+    opacity: 1;
+    pointer-events: auto;
+    animation: swimFive 5.8s ease-in-out infinite;
+}
+
+/* NATURAL FISH-LIKE MOVEMENT */
+
+@keyframes swimOne {
+    0%, 100% {
+        transform: translate(-50%,-50%) translate(0,0) rotate(-2deg);
+    }
+    50% {
+        transform: translate(-50%,-50%) translate(8px,-13px) rotate(2deg);
+    }
+}
+
+@keyframes swimTwo {
+    0%, 100% {
+        transform: translate(-50%,-50%) translate(0,0) rotate(2deg);
+    }
+    50% {
+        transform: translate(-50%,-50%) translate(-10px,12px) rotate(-2deg);
+    }
+}
+
+@keyframes swimThree {
+    0%, 100% {
+        transform: translate(-50%,-50%) translate(0,0) rotate(1deg);
+    }
+    50% {
+        transform: translate(-50%,-50%) translate(10px,-10px) rotate(-2deg);
+    }
+}
+
+@keyframes swimFour {
+    0%, 100% {
+        transform: translate(-50%,-50%) translate(0,0) rotate(1deg);
+    }
+    50% {
+        transform: translate(-50%,-50%) translate(-8px,-12px) rotate(-1deg);
+    }
+}
+
+@keyframes swimFive {
+    0%, 100% {
+        transform: translate(-50%,-50%) translate(0,0) rotate(-2deg);
+    }
+    50% {
+        transform: translate(-50%,-50%) translate(-9px,-11px) rotate(2deg);
+    }
+}
+
+/* FOOTER */
+
+.footer {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    padding: 0 12px;
+    color: #94701e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    z-index: 2;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .hero {
+        width: 225px;
+        height: 225px;
+    }
+
+    .hero img {
+        width: 62px;
+        margin-bottom: 8px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .description {
+        font-size: 10px;
+        max-width: 170px;
+    }
+
+    .tap-text {
+        margin-top: 10px;
+        font-size: 9px;
+    }
+
+    .card {
+        width: 145px;
+        min-height: 53px;
+        padding: 11px 8px;
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .card .symbol {
+        font-size: 17px;
+    }
+
+    .show .about {
+        left: 24%;
+        top: 22%;
+    }
+
+    .show .courses {
+        left: 76%;
+        top: 22%;
+    }
+
+    .show .gallery {
+        left: 17%;
+        top: 74%;
+    }
+
+    .show .registration {
+        left: 50%;
+        top: 87%;
+    }
+
+    .show .contact {
+        left: 83%;
+        top: 74%;
+    }
+
+    .footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+        bottom: 10px;
+    }
+}
+
+/* SMALL PHONES */
+
+@media(max-width: 380px) {
+
+    .hero {
+        width: 205px;
+        height: 205px;
+    }
+
+    .hero img {
+        width: 55px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .card {
+        width: 130px;
+        font-size: 10px;
+        min-height: 49px;
+    }
+
+    .show .about {
+        left: 24%;
+        top: 21%;
+    }
+
+    .show .courses {
+        left: 76%;
+        top: 21%;
+    }
+
+    .show .gallery {
+        left: 17%;
+        top: 74%;
+    }
+
+    .show .contact {
+        left: 83%;
+        top: 74%;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media(prefers-reduced-motion: reduce) {
+    .card {
+        animation: none !important;
+        transition: opacity .3s ease !important;
+    }
 }
 
 </style>
 </head>
+
 <body>
 
-<!-- Background -->
-<div class="shape1"></div>
-<div class="shape2"></div>
-<div class="shape3"></div>
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
 
-<!-- ==========================
-     HERO SECTION
-=========================== -->
+<main class="home-stage">
 
-<div class="hero" id="hero">
+    <!-- CENTRAL RDTC LOGO -->
 
-    <img src="latest logo revive NUB.png" alt="RDTC Logo">
+    <div
+        class="hero"
+        id="hero"
+        role="button"
+        tabindex="0"
+        aria-expanded="false"
+        aria-label="Explore RDTC navigation"
+    >
 
-    <h1>THE REFORMERS</h1>
+        <img
+            src="latest logo revive NUB.png"
+            alt="Revive NUB Logo"
+        >
 
-    <h2>RDTC MODEL VERSION 3.0</h2>
+        <h1>RDTC</h1>
 
-    <p>Tap To Explore</p>
+        <h2>MODEL VERSION</h2>
 
-</div>
+        <p class="description">
+            Revive NUB Discipleship Training Course
+        </p>
 
-<!-- ==========================
-     MENU CARDS
-=========================== -->
+        <p class="tap-text" id="tapText">
+            TAP TO EXPLORE
+        </p>
 
-<a href="about.html" class="card about">
+    </div>
 
-    📖 About RDTC
+    <!-- FLOATING NAVIGATION -->
 
-</a>
+    <a href="about.html" class="card about">
+        <span class="symbol">✦</span>
+        <span>About RDTC</span>
+    </a>
 
-<a href="courses.html" class="card courses">
+    <a href="courses.html" class="card courses">
+        <span class="symbol">▤</span>
+        <span>Explore Courses</span>
+    </a>
 
-    📚 Explore Courses
+    <a href="gallery.html" class="card gallery">
+        <span class="symbol">▧</span>
+        <span>Gallery</span>
+    </a>
 
-</a>
+    <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSen5XZbI4eY05gjmWg4iyRlSrTThU_9QT5arcMp1-xZ5cZvxQ/viewform?usp=dialog"
+        class="card registration"
+        target="_blank"
+        rel="noopener"
+    >
+        <span class="symbol">✎</span>
+        <span>Registration</span>
+    </a>
 
-<a href="gallery.html" class="card gallery">
+    <a href="contact.html" class="card contact">
+        <span class="symbol">✉</span>
+        <span>Contact</span>
+    </a>
 
-    🖼 Gallery
+</main>
 
-</a>
-
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSen5XZbI4eY05gjmWg4iyRlSrTThU_9QT5arcMp1-xZ5cZvxQ/viewform?usp=dialog" class="card registration">
-
-    📝 Registration
-
-</a>
-
-<a href="contact.html" class="card contact">
-
-    📞 Contact
-
-</a>
-
-<!-- ==========================
-     FOOTER LABEL
-=========================== -->
-
-<div style="position:fixed;
-bottom:20px;
-left:50%;
-transform:translateX(-50%);
-color:#0B7A3B;
-font-size:14px;
-font-weight:600;
-letter-spacing:1px;
-opacity:.7;">
-
-One Moment of Excellence
-
-</div>
-<!-- ==========================
-        JAVASCRIPT
-========================== -->
+<footer class="footer">
+    EQUIPPING LEADERS • RAISING DISCIPLES • TRANSFORMING LIVES
+</footer>
 
 <script>
 
 const hero = document.getElementById("hero");
+const tapText = document.getElementById("tapText");
 
-let opened = false;
+function toggleMenu() {
 
-hero.addEventListener("click", function(){
+    const isOpen = document.body.classList.toggle("show");
 
-    opened = !opened;
+    hero.setAttribute("aria-expanded", isOpen);
 
-    if(opened){
+    tapText.textContent = isOpen
+        ? "SELECT A PAGE"
+        : "TAP TO EXPLORE";
 
-        document.body.classList.add("show");
+}
 
-        hero.style.transform = "scale(.88)";
+hero.addEventListener("click", toggleMenu);
 
-        hero.style.boxShadow = "0 35px 70px rgba(11,122,59,.35)";
+hero.addEventListener("keydown", function(event) {
 
-        hero.querySelector("p").innerHTML = "Select a Page";
+    if (event.key === "Enter" || event.key === " ") {
 
-    }
-
-    else{
-
-        document.body.classList.remove("show");
-
-        hero.style.transform = "scale(1)";
-
-        hero.style.boxShadow = "0 25px 55px rgba(0,0,0,.15)";
-
-        hero.querySelector("p").innerHTML = "Tap To Explore";
+        event.preventDefault();
+        toggleMenu();
 
     }
 
 });
 
 </script>
-<script>
 
-const hero = document.getElementById("hero");
-
-hero.addEventListener("click", function(){
-
-document.body.classList.toggle("show");
-
-if(document.body.classList.contains("show")){
-
-hero.style.transform="scale(.88) rotate(360deg)";
-
-hero.querySelector("p").innerHTML="Choose a Section";
-
-}
-
-else{
-
-hero.style.transform="scale(1) rotate(0deg)";
-
-hero.querySelector("p").innerHTML="Tap To Explore";
-
-}
-
-});
-
-</script>
+</body>
+</html>
