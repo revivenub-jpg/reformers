@@ -1,512 +1,897 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Contact Us | RDTC Model Version 3.0</title>
+<title>RDTC | Contact Revive NUB</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+:root {
+    --cream: #f4eddd;
+    --light: #fffaf0;
+    --gold: #c69b35;
+    --gold-light: #e7c66d;
+    --black: #171612;
+    --grey: #706b60;
+    --line: rgba(198,155,53,.25);
 }
 
-body{
-
-background:linear-gradient(135deg,#f8fff8,#ffffff);
-
-overflow-x:hidden;
-
-color:#333;
-
-position:relative;
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* ==========================
-      LOGO WATERMARK
-========================== */
-
-body::before{
-
-content:"";
-
-position:fixed;
-
-top:50%;
-
-left:50%;
-
-transform:translate(-50%,-50%);
-
-width:700px;
-
-height:700px;
-
-background:url("latest logo revive NUB.png") center center no-repeat;
-
-background-size:contain;
-
-opacity:.05;
-
-z-index:-5;
-
+html {
+    scroll-behavior: smooth;
 }
 
-/* ==========================
-      BACKGROUND
-========================== */
-
-.shape1{
-
-position:fixed;
-
-width:520px;
-
-height:520px;
-
-background:#2E8B57;
-
-border-radius:50%;
-
-left:-220px;
-
-top:-220px;
-
-opacity:.08;
-
-filter:blur(10px);
-
-z-index:-4;
-
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+    position: relative;
 }
 
-.shape2{
-
-position:fixed;
-
-width:450px;
-
-height:450px;
-
-background:#FFD54F;
-
-border-radius:50%;
-
-right:-180px;
-
-bottom:-180px;
-
-opacity:.08;
-
-filter:blur(10px);
-
-z-index:-4;
-
+body::before {
+    content: "";
+    position: fixed;
+    width: 650px;
+    height: 650px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background: url("latest logo revive NUB.png") center/contain no-repeat;
+    opacity: .035;
+    z-index: -2;
+    pointer-events: none;
 }
 
-/* ==========================
-        HERO
-========================== */
-
-.hero{
-
-background:linear-gradient(135deg,#0B7A3B,#157347);
-
-padding:80px 20px;
-
-text-align:center;
-
-color:white;
-
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
-.hero img{
+/* HEADER */
 
-width:90px;
-
-margin-bottom:20px;
-
+.topbar {
+    width: 100%;
+    padding: 17px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,250,240,.96);
+    border-bottom: 1px solid var(--line);
 }
 
-.hero h1{
-
-font-size:46px;
-
-font-weight:800;
-
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.hero p{
-
-max-width:800px;
-
-margin:20px auto 0;
-
-font-size:18px;
-
-line-height:1.8;
-
-opacity:.95;
-
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
 }
 
-/* ==========================
-      CONTAINER
-========================== */
-
-.container{
-
-width:90%;
-
-max-width:1200px;
-
-margin:auto;
-
-padding:70px 0;
-
+.brand-name {
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 1px;
 }
 
-/* ==========================
-      SECTION TITLE
-========================== */
-
-.section-title{
-
-text-align:center;
-
-font-size:36px;
-
-color:#0B7A3B;
-
-margin-bottom:20px;
-
+.brand-name span {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 4px;
 }
 
-.section-text{
-
-text-align:center;
-
-max-width:850px;
-
-margin:auto;
-
-line-height:1.9;
-
-font-size:17px;
-
-color:#666;
-
-margin-bottom:60px;
-
+.back-link {
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid var(--gold);
+    padding: 11px 18px;
+    border-radius: 30px;
+    transition: .3s;
 }
 
+.back-link:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 85px 20px 95px;
+    background: linear-gradient(135deg,#211f19,#393226);
+    color: var(--light);
+    overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(231,198,109,.25);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero::before {
+    width: 420px;
+    height: 420px;
+    top: -250px;
+    left: -100px;
+}
+
+.hero::after {
+    width: 350px;
+    height: 350px;
+    bottom: -240px;
+    right: -80px;
+}
+
+.hero img {
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px,6vw,65px);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hero-line {
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin: 23px auto;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: auto;
+    color: #e5dfd1;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* MAIN */
+
+.container {
+    width: 88%;
+    max-width: 1120px;
+    margin: auto;
+    padding: 85px 0 40px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 60px;
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px,4vw,42px);
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.section-text {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* CONTACT CARDS */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 22px;
+}
+
+.contact-card {
+    background: var(--light);
+    border: 1px solid var(--line);
+    padding: 32px 25px;
+    min-height: 215px;
+    transition: .3s;
+    box-shadow: 0 12px 30px rgba(45,37,20,.04);
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 35px rgba(45,37,20,.09);
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+.contact-card p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.contact-card a {
+    color: #94701f;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.contact-card a:hover {
+    color: var(--black);
+    text-decoration: underline;
+}
+
+/* VISIT SECTION */
+
+.visit-section {
+    margin-top: 100px;
+}
+
+.visit-card {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    background: var(--light);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(45,37,20,.06);
+}
+
+.visit-info {
+    padding: 45px;
+}
+
+.visit-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.visit-info p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.visit-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 23px;
+}
+
+.visit-detail .symbol {
+    color: var(--gold);
+    font-size: 19px;
+}
+
+.visit-detail strong {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.visit-detail span {
+    display: block;
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.map-panel {
+    background: #e8dfcd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px;
+    min-height: 340px;
+    background-image:
+        linear-gradient(rgba(198,155,53,.07) 1px, transparent 1px),
+        linear-gradient(90deg,rgba(198,155,53,.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+.map-symbol {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: var(--black);
+    color: var(--gold-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+.map-panel h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.map-panel p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.map-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: var(--black);
+    color: var(--light);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.map-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+/* PARTNERSHIP */
+
+.partnership {
+    margin-top: 85px;
+    background: linear-gradient(135deg,#211f19,#393226);
+    padding: 60px 35px;
+    text-align: center;
+    color: var(--light);
+    border-radius: 5px;
+}
+
+.partnership .section-label {
+    color: var(--gold-light);
+}
+
+.partnership h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px,4vw,40px);
+    margin-bottom: 18px;
+}
+
+.partnership p {
+    max-width: 780px;
+    margin: auto;
+    color: #e4dfd4;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px 32px;
+    background: var(--gold-light);
+    color: var(--black);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.contact-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #171612;
+    color: var(--light);
+    text-align: center;
+    padding: 48px 20px;
+    margin-top: 70px;
+}
+
+.footer-logo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+footer p {
+    color: #c9c2b4;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-top: 12px;
+}
+
+.footer-line {
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+    .contact-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .visit-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:600px) {
+    .topbar {
+        padding: 14px 5%;
+    }
+
+    .brand img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .brand-name {
+        font-size: 12px;
+    }
+
+    .brand-name span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .back-link {
+        font-size: 10px;
+        padding: 10px 12px;
+    }
+
+    .hero {
+        padding: 65px 18px 75px;
+    }
+
+    .hero img {
+        width: 72px;
+        height: 72px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .container {
+        width: 91%;
+        padding-top: 60px;
+    }
+
+    .section-text {
+        font-size: 12px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .contact-card {
+        min-height: auto;
+        padding: 27px 23px;
+    }
+
+    .visit-section {
+        margin-top: 75px;
+    }
+
+    .visit-info {
+        padding: 30px 24px;
+    }
+
+    .visit-info h3 {
+        font-size: 25px;
+    }
+
+    .map-panel {
+        min-height: 290px;
+    }
+
+    .partnership {
+        padding: 48px 23px;
+        margin-top: 65px;
+    }
+
+    .partnership p {
+        font-size: 12px;
+    }
+}
+
+@media(max-width:360px) {
+    .brand-name span {
+        font-size: 7px;
+    }
+
+    .back-link {
+        padding: 9px 10px;
+    }
+}
 </style>
-
 </head>
 
 <body>
 
-<div class="shape1"></div>
+<!-- HEADER -->
 
-<div class="shape2"></div>
+<header class="topbar">
+
+    <div class="brand">
+        <img src="latest logo revive NUB.png" alt="Revive NUB Logo">
+
+        <div class="brand-name">
+            REVIVE NUB
+            <span>REVEALING JESUS • REBUILDING NATIONS</span>
+        </div>
+    </div>
+
+    <a href="home.html" class="back-link">← Back to Home</a>
+
+</header>
+
+<!-- HERO -->
 
 <section class="hero">
 
-<img src="latest logo revive NUB.png" alt="Logo">
+    <img src="latest logo revive NUB.png" alt="Revive NUB Logo">
 
-<h1>CONTACT US</h1>
+    <div class="eyebrow">WE ARE HERE TO CONNECT</div>
 
-<p>
+    <h1>CONTACT US</h1>
 
-We'd love to hear from you. Whether you're making an enquiry, seeking admission into RDTC, requesting partnership, or simply want to learn more about our programmes, our team is always ready to assist you.
+    <div class="hero-line"></div>
 
-</p>
+    <p>
+        We'd love to hear from you. Whether you're making an enquiry,
+        seeking admission into RDTC, requesting partnership, or simply
+        want to learn more about our programmes, our team is ready
+        to assist you.
+    </p>
 
 </section>
 
-<div class="container">
+<main class="container">
 
-<h2 class="section-title">
+    <!-- INTRODUCTION -->
 
-Let's Connect
+    <section class="intro">
 
-</h2>
+        <div class="section-label">LET'S CONNECT</div>
 
-<p class="section-text">
+        <h2 class="section-title">We'd Love to Hear From You</h2>
 
-We believe every conversation is an opportunity to encourage, guide, and serve. Feel free to reach out through any of the channels below, and we'll be happy to respond.
+        <p class="section-text">
+            We believe every conversation is an opportunity to encourage,
+            guide, and serve. Reach out through any of the channels below.
+            We look forward to connecting with you.
+        </p>
 
-</p>
-<!-- ==========================
-      CONTACT INFORMATION
-========================== -->
+    </section>
 
-<div class="contact-grid">
+    <!-- CONTACT INFORMATION -->
 
-<div class="contact-card">
+    <section class="contact-grid">
 
-<div class="icon">📍</div>
+        <article class="contact-card">
 
-<h3>Our Location</h3>
+            <div class="card-icon">⌖</div>
 
-<p>
+            <h3>Our Location</h3>
 
-146b Berom Road west of mines quarters, Jos, Plateau State<br>
-Nigeria
+            <p>
+                146b Berom Road, West of Mines Quarters,
+                Jos, Plateau State, Nigeria.
+            </p>
 
-</p>
+        </article>
 
-</div>
+        <article class="contact-card">
 
-<div class="contact-card">
+            <div class="card-icon">☎</div>
 
-<div class="icon">📞</div>
+            <h3>Phone Number</h3>
 
-<h3>Phone Number</h3>
+            <p>
+                <a href="tel:+2348108208426">
+                    +234 810 820 8426
+                </a>
+                <br>
+                Call us for enquiries and assistance.
+            </p>
 
-<p>
+        </article>
 
-+2348108208426<br>
+        <article class="contact-card">
 
-</p>
+            <div class="card-icon">✉</div>
 
-</div>
+            <h3>Email Address</h3>
 
-<div class="contact-card">
+            <p>
+                <a href="mailto:revivenub@gmail.com">
+                    revivenub@gmail.com
+                </a>
+                <br>
+                Send us your enquiries and correspondence.
+            </p>
 
-<div class="icon">✉️</div>
+        </article>
 
-<h3>Email Address</h3>
+        <article class="contact-card">
 
-<p>
+            <div class="card-icon">◷</div>
 
-revivenub@gmail.com
+            <h3>Office Hours</h3>
 
-</p>
+            <p>
+                Please contact us by phone or email
+                to confirm office availability and
+                arrange a visit.
+            </p>
 
-</div>
+        </article>
 
-<div class="contact-card">
+        <article class="contact-card">
 
-<div class="icon">🕒</div>
+            <div class="card-icon">◎</div>
 
-<h3>Office Hours</h3>
+            <h3>Follow Us</h3>
 
-<p>
+            <p>
+                Facebook<br>
+                Instagram<br>
+                Search for Revive NUB on our social platforms.
+            </p>
 
-Friday – saturday<br>
+        </article>
 
-8:00 AM – 5:00 PM
+        <article class="contact-card">
 
-</p>
+            <div class="card-icon">◇</div>
 
-</div>
+            <h3>Partnership</h3>
 
-<div class="contact-card">
+            <p>
+                We welcome churches, ministries, and
+                organizations interested in partnering
+                to raise disciples and transform lives.
+            </p>
 
-<div class="icon">🌐</div>
+        </article>
 
-<h3>Follow Us</h3>
+    </section>
 
-<p>
+    <!-- WHATSAPP CONTACT -->
 
-Facebook<br>
+    <section class="partnership" style="margin-top:70px;">
 
-Instagram<br>
-</p>
+        <div class="section-label">DIRECT COMMUNICATION</div>
 
-</div>
+        <h2>Connect With Our Team</h2>
 
-<div class="contact-card">
+        <p>
+            Have a question about admission, training, or any of our
+            programmes? Send us a message directly on WhatsApp.
+            We would be glad to hear from you.
+        </p>
 
-<div class="icon">🤝</div>
+        <a
+            href="https://wa.me/2348108208426"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-btn">
+            MESSAGE US ON WHATSAPP →
+        </a>
 
-<h3>Partnership</h3>
+    </section>
 
-<p>
+    <!-- VISIT US -->
 
-We welcome churches, ministries and organizations interested in partnering with RDTC to raise disciples and transform lives.
+    <section class="visit-section">
 
-</p>
+        <div class="intro" style="margin-bottom:40px;">
 
-</div>
+            <div class="section-label">FIND YOUR WAY TO US</div>
 
-</div>
+            <h2 class="section-title">Visit Us</h2>
 
-<section style="margin-top:80px;">
+            <p class="section-text">
+                We warmly welcome you to visit us for enquiries,
+                fellowship, training, or partnership. Our centre
+                is located in Jos, Plateau State, Nigeria.
+            </p>
 
-<h2 class="section-title">
+        </div>
 
-📍 Visit Us
+        <div class="visit-card">
 
-</h2>
+            <div class="visit-info">
 
-<p class="section-text">
+                <div class="section-label">OUR TRAINING CENTRE</div>
 
-We warmly welcome you to visit us for enquiries, fellowship, training, or partnership. Our doors are always open to everyone seeking spiritual growth and leadership development.
+                <h3>Revive NUB Equip Training Center</h3>
 
-</p>
+                <p>
+                    We welcome individuals, churches, ministries,
+                    and organizations who desire to learn more
+                    about our vision and programmes.
+                </p>
 
-<div style="background:white;
-padding:40px;
-border-radius:25px;
-box-shadow:0 15px 35px rgba(0,0,0,.08);
-text-align:center;">
+                <div class="visit-detail">
+                    <div class="symbol">⌖</div>
+                    <div>
+                        <strong>Address</strong>
+                        <span>
+                            146b Berom Road, West of Mines Quarters,
+                            Jos, Plateau State, Nigeria.
+                        </span>
+                    </div>
+                </div>
 
-<h3 style="color:#0B7A3B;
-font-size:30px;
-margin-bottom:20px;">
+                <div class="visit-detail">
+                    <div class="symbol">☎</div>
+                    <div>
+                        <strong>Phone</strong>
+                        <span>+234 810 820 8426</span>
+                    </div>
+                </div>
 
-The Revive NUB Discipleship Training Course
+                <div class="visit-detail">
+                    <div class="symbol">✉</div>
+                    <div>
+                        <strong>Email</strong>
+                        <span>revivenub@gmail.com</span>
+                    </div>
+                </div>
 
-</h3>
+            </div>
 
-<p style="font-size:18px;
-line-height:2;
-color:#555;">
+            <div class="map-panel">
 
-📍 Jos, Plateau State, Nigeria
+                <div class="map-symbol">⌖</div>
 
-<br><br>
+                <h3>Find Our Centre</h3>
 
-📞 +2348108208426
+                <p>
+                    146b Berom Road<br>
+                    West of Mines Quarters<br>
+                    Jos, Plateau State
+                </p>
 
-<br><br>
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=146b+Berom+Road+West+of+Mines+Quarters+Jos+Plateau+State+Nigeria"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-btn">
+                    GET DIRECTIONS →
+                </a>
 
-✉️ revivenub@gmail.com
+            </div>
 
-<br><br>
+        </div>
 
-🕒 Monday – Friday | 8:00 AM – 5:00 PM
+    </section>
 
-</p>
+    <!-- PARTNERSHIP INVITATION -->
 
-</div>
+    <section class="partnership">
 
-</section>
+        <div class="section-label">BUILD WITH US</div>
 
+        <h2>Partner With Revive NUB</h2>
 
+        <p>
+            The work of revealing Jesus, raising disciples, and
+            rebuilding nations requires committed people and
+            meaningful partnerships. We welcome churches,
+            ministries, individuals, and organizations who share
+            a passion for spiritual growth, leadership development,
+            and generational transformation.
+        </p>
 
-<!-- ==========================
-      FOOTER
-========================== -->
+        <a
+            href="mailto:revivenub@gmail.com?subject=Revive%20NUB%20Partnership%20Enquiry"
+            class="contact-btn">
+            DISCUSS A PARTNERSHIP →
+        </a>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
 
 <footer>
 
-<img src="latest logo revive NUB.png"
-style="width:75px;
-margin-bottom:20px;">
+    <img
+        src="latest logo revive NUB.png"
+        alt="Revive NUB Logo"
+        class="footer-logo">
 
-<h2 style="font-size:32px;">
+    <h2>REVIVE NUB</h2>
 
-THE REFORMERS
+    <p>
+        Revealing Jesus • Rebuilding Nations
+    </p>
 
-</h2>
+    <div class="footer-line"></div>
 
-<h3 style="margin-top:10px;
-font-weight:500;">
-
-RDTC MODEL VERSION 3.0
-
-</h3>
-
-<p style="margin-top:20px;
-max-width:700px;
-margin-left:auto;
-margin-right:auto;
-line-height:1.9;
-opacity:.9;">
-
-Equipping Leaders • Raising Disciples • Transforming Lives Through Sound Biblical Teaching
-
-</p>
-
-<hr style="width:130px;
-margin:35px auto;
-border:2px solid rgba(255,255,255,.3);">
-
-<p>
-
-© 2026 Revive NUB. All Rights Reserved.
-
-</p>
-
-<p style="margin-top:12px;
-font-weight:700;
-letter-spacing:1px;">
-
-One Moment of Excellence
-
-</p>
+    <p>
+        © 2026 Revive NUB. All Rights Reserved.
+    </p>
 
 </footer>
 
-</div>
-
-<style>
-
-/* ==========================
-      FOOTER
-========================== */
-
-footer{
-
-background:#0B7A3B;
-
-padding:60px 20px;
-
-color:white;
-
-text-align:center;
-
-margin-top:60px;
-
-}
-
-/* ==========================
-      SMOOTH FADE
-========================== */
-
-.contact-card,
-.contact-form,
-.hero{
-
-animation:fadeUp .8s ease;
-
-}
-
-@keyframes fadeUp{
-
-from{
-
-opacity:0;
-
-transform:translateY(30px);
-
-}
-
-to{
-
-opacity:1;
-
-transform:translateY(0);
-
-}
-
-}
-
-</style>
-
 </body>
-
 </html>
